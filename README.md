@@ -4,6 +4,11 @@
 - visual Studio 2022 17.14.18 ou superior.
 - SDK .NET 8.0 instalado.
 
+## Execução
+- Execução típica de uma solução do Visual Studio
+- Dentro do diretório principal abra o diretório "Tasks"
+- E execute Program.cs
+
 ## Anotações
 
 Escolhi C# pra realizar as tarefas pra desenvolver mais ainda familiariade com a
@@ -25,3 +30,4 @@ concretos.
 
 Listas dos tipos "Paciente", "Consulta" & "Profissional" a serem manipulada pelas
 "services" também declaradas em "Tests".
+
