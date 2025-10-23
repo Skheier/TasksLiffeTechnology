@@ -1,0 +1,14 @@
+C:\projetils\C#\ageCalc\ageCalc\bin\Debug\net8.0\ageCalc.exe
+C:\projetils\C#\ageCalc\ageCalc\bin\Debug\net8.0\ageCalc.deps.json
+C:\projetils\C#\ageCalc\ageCalc\bin\Debug\net8.0\ageCalc.runtimeconfig.json
+C:\projetils\C#\ageCalc\ageCalc\bin\Debug\net8.0\ageCalc.dll
+C:\projetils\C#\ageCalc\ageCalc\bin\Debug\net8.0\ageCalc.pdb
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\ageCalc.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\ageCalc.AssemblyInfoInputs.cache
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\ageCalc.AssemblyInfo.cs
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\ageCalc.csproj.CoreCompileInputs.cache
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\ageCalc.dll
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\refint\ageCalc.dll
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\ageCalc.pdb
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\ageCalc.genruntimeconfig.cache
+C:\projetils\C#\ageCalc\ageCalc\obj\Debug\net8.0\ref\ageCalc.dll
